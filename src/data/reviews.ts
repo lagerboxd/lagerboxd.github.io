@@ -1,9 +1,11 @@
+import type { Quote } from "../types";
+
 /* Reviews shown to every visitor.
  *
  * To add a comment, paste it here exactly as written. The app never edits the text.
  *
  *   {
- *     bar: "cantab",                      // id from data/bars.js
+ *     bar: "cantab",                      // id from src/data/bars.ts
  *     author: "their username",
  *     source: "Reddit",
  *     url: "https://www.reddit.com/...",  // link to the original comment
@@ -14,11 +16,11 @@
  *
  * Entries with sample: true are labeled as samples and don't count toward a bar's average.
  */
-window.REVIEWS = [
+export const REVIEWS: Quote[] = [
   {
     bar: "cantab",
     author: "Sample reviewer",
-    text: "This is a template review. It's here to show how a review looks on the page. Delete it from data/reviews.js whenever you like.",
+    text: "This is a template review. It's here to show how a review looks on the page. Delete it from src/data/reviews.ts whenever you like.",
     rating: 3.5,
     sample: true
   }

@@ -1,6 +1,8 @@
+import type { Bar, Photo } from "../types";
+
 // Bar data. Locations and most hours: (c) OpenStreetMap contributors, ODbL (openstreetmap.org/copyright).
 // Last checked December 2026.
-window.AREAS = {
+export const AREAS: Record<string, Photo> = {
  "Harvard": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Autumn_night_in_Harvard_Square_%284102878068%29.jpg/960px-Autumn_night_in_Harvard_Square_%284102878068%29.jpg",
   "by": "EandJsFilmCrew",
@@ -52,7 +54,7 @@ window.AREAS = {
  }
 };
 // photos: the first is the poster. own: true means the image is loaded from the bar's own website and belongs to the bar.
-window.BARS = [
+export const BARS: Bar[] = [
  {
   "id": "cantab",
   "name": "Cantab Lounge",

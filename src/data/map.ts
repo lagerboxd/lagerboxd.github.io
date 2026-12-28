@@ -1,6 +1,6 @@
 // Simplified map of Cambridge, MA, drawn from OpenStreetMap data. (c) OpenStreetMap contributors, ODbL.
 // Position of a place: x = pad + (lon - map.lon) * kx, y = pad + (map.lat - lat) * ky
-window.MAP = {
+export const MAP = {
  "w": 360,
  "h": 269,
  "lon": -71.1603989,
